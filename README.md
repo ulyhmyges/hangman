@@ -1,13 +1,10 @@
-# lePendu
+# Hangman
 
-Le but du Pendu consiste à deviner un mot
-Vous avez droit à huit erreurs
-à la neuvième c'est la potence...
+The goal of the Hangman is to guess a hidden word.
+You're allowed eight mistakes-on the nineth, it's the gallows
 
-
-Mini application en python
-GUI Tkinter
-
+Mini Python application
+GUI built with Tkinter
 
 Greta 78 en 2021
 
@@ -29,5 +26,5 @@ python -m pip install -r requirements.txt
 Start the game by running the command:
 
 ```shell
-python lePendu.py
+python hangman.py
 ```
