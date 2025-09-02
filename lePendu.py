@@ -314,7 +314,7 @@ def hangman(compteur):
 
     # appeler, redimensionner l'image et la mettre dans le tableau
     hangman0 = Image.open(dico[compteur])
-    tableau.image = ImageTk.PhotoImage(hangman0.resize((350, 350), Image.ANTIALIAS))
+    tableau.image = ImageTk.PhotoImage(hangman0.resize((350, 350), Image.Resampling.LANCZOS))
     tableau.create_image(0, 0, image=tableau.image, anchor='nw')
 
 
@@ -414,7 +414,7 @@ def ecran3():
 
     # appeler, redimensionner l'image et la mettre dans le tableau
     hangman0 = Image.open('hg0.png')
-    tableau.image = ImageTk.PhotoImage(hangman0.resize((350, 350), Image.ANTIALIAS))
+    tableau.image = ImageTk.PhotoImage(hangman0.resize((350, 350), Image.Resampling.LANCZOS))
     tableau.create_image(0, 0, image=tableau.image, anchor='nw')
 
 ##    # image du pendu
